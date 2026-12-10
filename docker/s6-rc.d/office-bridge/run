@@ -1,0 +1,2 @@
+#!/command/with-contenv sh
+exec /opt/hermes/.venv/bin/python /opt/hermes/docker/office-bridge.py
