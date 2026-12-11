@@ -1,2 +1,3 @@
 #!/command/with-contenv sh
-exec /opt/hermes/.venv/bin/python /opt/hermes/docker/office-bridge.py
+# Run with the same non-root identity as the Hermes agent, for shared SQLite access.
+exec /command/s6-setuidgid hermes /opt/hermes/.venv/bin/python /opt/hermes/docker/office-bridge.py
